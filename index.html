@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>JOURNAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,5 +20,74 @@
     </nav>
     <a class="subscribe-button" href="#">Subscribe</a>
   </header>
+
+  <main>
+    <article class="hero">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=1600&amp;q=90" alt="Модна редакційна фотосесія на вулиці">
+      <div class="hero-copy">
+        <p class="category">Lifestyle</p>
+        <h1>The perfect weekend getaway</h1>
+        <p class="excerpt">Leave the city behind and discover a slower rhythm among quiet roads, familiar landscapes and unhurried mornings.</p>
+        <a class="comment-link" href="#">Leave a comment</a>
+      </div>
+    </article>
+
+    <section class="article-grid" aria-label="Latest articles">
+      <article class="article-card">
+        <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&amp;fit=crop&amp;w=900&amp;q=90" alt="Колекція одягу в стильній студії">
+        <p class="category">Lifestyle</p>
+        <h2>More than just a morning cup</h2>
+        <p class="excerpt">A small ritual can change the pace of an entire day, turning familiar moments into something worth noticing.</p>
+      </article>
+      <article class="article-card">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=900&amp;q=90" alt="Стильна жінка в міському образі">
+        <p class="category">Design</p>
+        <h2>The beauty of working slowly</h2>
+        <p class="excerpt">Inside the studios where fewer tools, better materials and considered spaces make room for original ideas.</p>
+      </article>
+      <article class="article-card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=900&amp;q=90" alt="Сучасний вуличний модний образ">
+        <p class="category">Travel</p>
+        <h2>Where the road becomes quiet</h2>
+        <p class="excerpt">Following the water north reveals villages, open skies and the uncomplicated pleasure of taking the long way.</p>
+      </article>
+      <article class="article-card">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&amp;fit=crop&amp;w=900&amp;q=90" alt="Мінімалістичний модний образ">
+        <p class="category">Interiors</p>
+        <h2>Living with less, beautifully</h2>
+        <p class="excerpt">An intimate home proves that restraint is not emptiness, but an invitation to see each object more clearly.</p>
+      </article>
+    </section>
+
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Sign up for our newsletter!</h2>
+      <form class="newsletter-form">
+        <label class="sr-only" for="newsletter-email">Email address</label>
+        <input id="newsletter-email" type="email" placeholder="Enter your email address" required>
+        <button type="submit" aria-label="Підписатися">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"></path></svg>
+        </button>
+      </form>
+    </section>
+
+    <section class="article-grid article-grid-bottom" aria-label="More articles">
+      <article class="article-card">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&amp;fit=crop&amp;w=900&amp;q=90" alt="Елегантне жіноче взуття">
+        <p class="category">Music</p>
+        <h2>Top 10 song for running</h2>
+        <p class="excerpt">Ten tracks for finding a steady rhythm, from the first warm-up to the final stretch at the end of the road.</p>
+      </article>
+      <article class="article-card">
+        <img src="https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&amp;fit=crop&amp;w=900&amp;q=90" alt="Жіночий образ у теплій зимовій моді">
+        <p class="category">Lifestyle</p>
+        <h2>Cold winter days</h2>
+        <p class="excerpt">Making a season of grey afternoons through warm windows, wool coats and evenings spent entirely indoors.</p>
+      </article>
+    </section>
+
+    <nav class="pagination" aria-label="Пагінація">
+      <button type="button">Load more</button>
+    </nav>
+  </main>
 </body>
 </html>
