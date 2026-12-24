@@ -150,16 +150,49 @@ h2 {
   margin-bottom: 82px;
 }
 
+.article-card {
+  min-width: 0;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+
 .article-card > img {
   height: 360px;
   margin-bottom: 22px;
   aspect-ratio: 1.6 / 1;
+  overflow: hidden;
+  transition: filter 240ms ease, opacity 240ms ease;
+}
+
+.article-card:hover > img {
+  filter: grayscale(100%) contrast(1.04);
+  opacity: 0.88;
+}
+
+.article-card .category {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: #777777;
+}
+
+.article-card .category::after {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--border);
 }
 
 .article-card h2 {
   max-width: 520px;
   font-size: 34px;
   line-height: 1.12;
+  transition: color 180ms ease;
+}
+
+.article-card:hover h2 {
+  color: #666666;
 }
 
 .article-card .excerpt {
